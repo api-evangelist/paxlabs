@@ -72,15 +72,72 @@ PAX Labs designs and manufactures premium vaporizer products for cannabis consum
 
 Everything profiled for PAX Labs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/paxlabs/](https://apis.io/providers/paxlabs/)** — or go straight to one of the APIs or properties below.
 
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [PAX Labs Domain Security](https://apis.io/security/paxlabs/paxlabs-domain-security/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.pax.com)
+- [Documentation](https://help.pax.com/)
+- [Terms of service](https://www.pax.com/policies/terms-conditions)
+- [Privacy policy](https://privacy.pax.com)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/paxlabs/](https://apis.io/providers/paxlabs/).
+**Kin Score 11.5** — emerging · rubric 0.30.0 · scored 2026-12-20
+
+| Facet | Score |
+|---|---|
+| Discoverability | 51.8 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 27.7 |
+
+**Agent readiness 4.6** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | platform (partial credit) |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/paxlabs/](https://apis.io/providers/paxlabs/).
 
 ## How this profile is made
 
